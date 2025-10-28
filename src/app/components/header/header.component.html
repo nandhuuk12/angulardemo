@@ -1,0 +1,42 @@
+<header class="header" role="banner">
+  <nav class="navbar" role="navigation" aria-label="main navigation">
+    <div class="container">
+      <div class="nav-brand">
+        <a href="#home" class="brand-logo" aria-label="Nans Catering Home">
+          <h1>Nans Catering</h1>
+        </a>
+      </div>
+      
+      <div class="nav-contact" role="complementary">
+        <div class="contact-info">
+          <a [href]="'tel:' + businessInfo?.phone" 
+             class="contact-link phone-link" 
+             aria-label="Call Nans Catering">
+            <span class="icon">📞</span>
+            <span class="text">{{ businessInfo?.phone }}</span>
+          </a>
+          
+          <a [href]="'mailto:' + businessInfo?.email" 
+             class="contact-link email-link" 
+             aria-label="Email Nans Catering">
+            <span class="icon">✉️</span>
+            <span class="text">{{ businessInfo?.email }}</span>
+          </a>
+        </div>
+        
+        <div class="cta-buttons">
+          <a href="#quote" class="btn btn-primary" aria-describedby="quote-description">
+            Get a Quote
+          </a>
+          <span id="quote-description" class="sr-only">Navigate to quote request form</span>
+          
+          <a [href]="'tel:' + businessInfo?.phone" 
+             class="btn btn-secondary" 
+             aria-label="Call now for immediate service">
+            Call Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

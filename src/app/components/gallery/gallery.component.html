@@ -1,0 +1,100 @@
+<section class="gallery" id="gallery" role="main">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Photo Gallery</h2>
+      <div class="section-underline" aria-hidden="true"></div>
+      <p class="section-subtitle">
+        A glimpse into our beautifully presented dishes and successful events
+      </p>
+    </div>
+    
+    <div class="gallery-grid" role="list" *ngIf="galleryItems.length > 0">
+      <article 
+        class="gallery-item" 
+        role="listitem"
+        *ngFor="let item of galleryItems; let i = index; trackBy: trackByGalleryItem"
+        (click)="openLightbox(i)"
+        (keydown.enter)="openLightbox(i)"
+        (keydown.space)="openLightbox(i)"
+        tabindex="0"
+        [attr.aria-label]="item.alt + '. Click to view full size.'">
+        
+        <div class="image-container">
+          <div class="image-placeholder" [attr.aria-label]="item.alt">
+            <span class="placeholder-icon">🍽️</span>
+            <span class="placeholder-text">{{ item.caption }}</span>
+          </div>
+          <div class="image-overlay">
+            <span class="overlay-icon" aria-hidden="true">🔍</span>
+            <span class="overlay-text">View Full Size</span>
+          </div>
+        </div>
+        
+        <div class="item-info">
+          <h3 class="item-title">{{ item.caption }}</h3>
+          <p class="item-category" *ngIf="item.category">
+            {{ getCategoryLabel(item.category) }}
+          </p>
+        </div>
+      </article>
+    </div>
+    
+    <div class="gallery-empty" *ngIf="galleryItems.length === 0">
+      <p>Loading gallery images...</p>
+    </div>
+  </div>
+  
+  <!-- Lightbox Modal -->
+  <div 
+    class="lightbox-modal" 
+    [class.active]="showLightbox"
+    role="dialog" 
+    aria-modal="true" 
+    [attr.aria-label]="currentImage ? currentImage.caption : ''"
+    *ngIf="showLightbox">
+    
+    <div class="modal-backdrop" (click)="closeLightbox()" aria-hidden="true"></div>
+    
+    <div class="modal-content" role="document">
+      <button 
+        class="modal-close" 
+        (click)="closeLightbox()" 
+        aria-label="Close gallery">
+        ×
+      </button>
+      
+      <div class="modal-navigation" *ngIf="galleryItems.length > 1">
+        <button 
+          class="nav-btn prev-btn" 
+          (click)="previousImage()" 
+          [disabled]="currentImageIndex === 0"
+          aria-label="Previous image">
+          ‹
+        </button>
+        
+        <button 
+          class="nav-btn next-btn" 
+          (click)="nextImage()" 
+          [disabled]="currentImageIndex === galleryItems.length - 1"
+          aria-label="Next image">
+          ›
+        </button>
+      </div>
+      
+      <div class="modal-image" *ngIf="currentImage">
+        <div class="image-placeholder-large" [attr.aria-label]="currentImage.alt">
+          <span class="placeholder-icon-large">🍽️</span>
+          <span class="placeholder-text-large">{{ currentImage.caption }}</span>
+        </div>
+        
+        <div class="image-info">
+          <h3 class="image-title">{{ currentImage.caption }}</h3>
+          <p class="image-description">{{ currentImage.alt }}</p>
+          <p class="image-counter" aria-live="polite">
+            {{ currentImageIndex + 1 }} of {{ galleryItems.length }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

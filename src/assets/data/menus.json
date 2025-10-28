@@ -1,0 +1,375 @@
+{
+  "business": {
+    "name": "Nans Catering",
+    "email": "nandha1224@gmail.com",
+    "phone": "+918220527213"
+  },
+  "events": [
+    {
+      "id": "birthday",
+      "title": "Birthday",
+      "description": "Custom cakes & party platters",
+      "icon": "🎂"
+    },
+    {
+      "id": "marriage",
+      "title": "Marriage (Wedding) Menu",
+      "description": "Traditional wedding feast",
+      "icon": "💍"
+    },
+    {
+      "id": "reception",
+      "title": "Reception",
+      "description": "Elegant reception buffet",
+      "icon": "🥂"
+    },
+    {
+      "id": "corporate",
+      "title": "Corporate",
+      "description": "On-time corporate catering",
+      "icon": "🏢"
+    },
+    {
+      "id": "festival",
+      "title": "Festival",
+      "description": "Festival special thali",
+      "icon": "🎉"
+    },
+    {
+      "id": "anniversary",
+      "title": "Anniversary",
+      "description": "Romantic menu for special celebrations",
+      "icon": "💖"
+    },
+    {
+      "id": "babyshower",
+      "title": "Baby Shower",
+      "description": "Comfort food & snacks",
+      "icon": "👶"
+    },
+    {
+      "id": "housewarming",
+      "title": "Housewarming",
+      "description": "Auspicious meals for new beginnings",
+      "icon": "🏠"
+    },
+    {
+      "id": "engagement",
+      "title": "Engagement",
+      "description": "Celebration buffet for engagements",
+      "icon": "💎"
+    },
+    {
+      "id": "graduation",
+      "title": "Graduation",
+      "description": "Achievement celebration meals",
+      "icon": "🎓"
+    },
+    {
+      "id": "religious",
+      "title": "Religious Ceremonies",
+      "description": "Traditional prasadam and sacred meals",
+      "icon": "🙏"
+    }
+  ],
+  "menus": {
+    "breakfast": [
+      {
+        "name": "Idli",
+        "desc": "Soft steamed rice cakes served with sambar & coconut chutney",
+        "veg": true,
+        "priceRange": "₹60-80"
+      },
+      {
+        "name": "Medu Vada",
+        "desc": "Crispy lentil donuts with coconut chutney and sambar",
+        "veg": true,
+        "priceRange": "₹70-90"
+      },
+      {
+        "name": "Pongal",
+        "desc": "Savory rice & dal dish, seasoned with ghee, pepper, and cashews",
+        "veg": true,
+        "priceRange": "₹80-100"
+      },
+      {
+        "name": "Dosa Varieties",
+        "desc": "Crispy fermented rice crepes — plain, masala, rava, or onion",
+        "veg": true,
+        "priceRange": "₹80-120"
+      },
+      {
+        "name": "Uttapam",
+        "desc": "Thick pancake-style fermented crepe with vegetables",
+        "veg": true,
+        "priceRange": "₹90-110"
+      },
+      {
+        "name": "Upma",
+        "desc": "Savory semolina dish with vegetables and South Indian spices",
+        "veg": true,
+        "priceRange": "₹60-80"
+      }
+    ],
+    "lunch": [
+      {
+        "name": "Sambar Rice",
+        "desc": "Traditional lentil curry with steamed rice and vegetables",
+        "veg": true,
+        "priceRange": "₹120-150"
+      },
+      {
+        "name": "Vegetarian Thali",
+        "desc": "Complete meal with 4 curries, rice, rasam, curd, papad & pickle",
+        "veg": true,
+        "priceRange": "₹180-220"
+      },
+      {
+        "name": "Fish Curry with Rice",
+        "desc": "Coastal-style fish curry with coconut base and steamed rice",
+        "veg": false,
+        "priceRange": "₹200-250"
+      },
+      {
+        "name": "Chicken Chettinad",
+        "desc": "Spicy South Indian chicken curry with aromatic spices",
+        "veg": false,
+        "priceRange": "₹220-270"
+      },
+      {
+        "name": "Mutton Curry",
+        "desc": "Traditional South Indian style mutton curry with rice",
+        "veg": false,
+        "priceRange": "₹280-320"
+      },
+      {
+        "name": "Vegetable Biryani",
+        "desc": "Fragrant basmati rice with mixed vegetables and spices",
+        "veg": true,
+        "priceRange": "₹160-200"
+      }
+    ],
+    "tea": [
+      {
+        "name": "Masala Chai",
+        "desc": "Aromatic spiced Indian tea with milk and traditional spices",
+        "veg": true,
+        "priceRange": "₹30-40"
+      },
+      {
+        "name": "Murukku",
+        "desc": "Crispy spiral-shaped South Indian snack made from rice flour",
+        "veg": true,
+        "priceRange": "₹80-100"
+      },
+      {
+        "name": "Bonda",
+        "desc": "Deep-fried potato-filled snack with chutneys",
+        "veg": true,
+        "priceRange": "₹60-80"
+      },
+      {
+        "name": "Bajji Varieties",
+        "desc": "Assorted vegetable fritters - onion, chilli, potato",
+        "veg": true,
+        "priceRange": "₹70-90"
+      },
+      {
+        "name": "Samosa",
+        "desc": "Crispy pastry filled with spiced vegetables",
+        "veg": true,
+        "priceRange": "₹50-70"
+      },
+      {
+        "name": "Mixture",
+        "desc": "Traditional South Indian savory snack mix",
+        "veg": true,
+        "priceRange": "₹90-120"
+      }
+    ],
+    "dinner": [
+      {
+        "name": "Chicken Biryani",
+        "desc": "Fragrant basmati rice layered with spiced chicken",
+        "veg": false,
+        "priceRange": "₹220-270"
+      },
+      {
+        "name": "Mutton Biryani",
+        "desc": "Premium biryani with tender mutton and aromatic spices",
+        "veg": false,
+        "priceRange": "₹280-350"
+      },
+      {
+        "name": "Rasam Rice",
+        "desc": "Tangy tamarind-based soup with steamed rice",
+        "veg": true,
+        "priceRange": "₹100-130"
+      },
+      {
+        "name": "Kuzhi Paniyaram",
+        "desc": "Ball-shaped dumplings made from fermented batter",
+        "veg": true,
+        "priceRange": "₹80-100"
+      },
+      {
+        "name": "Curd Rice",
+        "desc": "Comforting rice mixed with yogurt and traditional seasonings",
+        "veg": true,
+        "priceRange": "₹80-100"
+      },
+      {
+        "name": "South Indian Meals",
+        "desc": "Complete dinner thali with multiple curries and sides",
+        "veg": true,
+        "priceRange": "₹200-250"
+      }
+    ],
+    "birthday_special": [
+      {
+        "name": "Mini Idli Shots",
+        "desc": "Creative bite-sized idli servings in shot glasses with chutneys",
+        "veg": true,
+        "priceRange": "₹150-200"
+      },
+      {
+        "name": "South Indian Fusion Cake",
+        "desc": "Traditional flavors like coconut, jaggery, cardamom in cake form",
+        "veg": true,
+        "priceRange": "₹800-1200"
+      },
+      {
+        "name": "Birthday Platter",
+        "desc": "Assorted South Indian snacks and sweets for celebrations",
+        "veg": true,
+        "priceRange": "₹300-500"
+      },
+      {
+        "name": "Kesari Bath",
+        "desc": "Sweet semolina dessert garnished with nuts and raisins",
+        "veg": true,
+        "priceRange": "₹120-150"
+      }
+    ],
+    "marriage_menu": [
+      {
+        "name": "Traditional Wedding Sadhya",
+        "desc": "Elaborate banana leaf meal with 15+ dishes including multiple curries, rice varieties, and sweets",
+        "veg": true,
+        "priceRange": "₹350-500"
+      },
+      {
+        "name": "Non-Vegetarian Wedding Feast",
+        "desc": "Comprehensive meal including mutton, chicken, fish curries with traditional accompaniments",
+        "veg": false,
+        "priceRange": "₹450-650"
+      },
+      {
+        "name": "Wedding Sweets Platter",
+        "desc": "Assorted traditional sweets - mysore pak, laddu, halwa varieties",
+        "veg": true,
+        "priceRange": "₹200-300"
+      },
+      {
+        "name": "Payasam Varieties",
+        "desc": "Traditional South Indian desserts - rice, semiya, paruppu payasam",
+        "veg": true,
+        "priceRange": "₹100-150"
+      }
+    ],
+    "reception_menu": [
+      {
+        "name": "Continental + South Indian Fusion Buffet",
+        "desc": "Elegant combination buffet featuring both traditional and modern dishes",
+        "veg": false,
+        "priceRange": "₹400-600"
+      },
+      {
+        "name": "Live Dosa Counter",
+        "desc": "Interactive dosa station with multiple varieties prepared fresh",
+        "veg": true,
+        "priceRange": "₹200-300"
+      },
+      {
+        "name": "Chaat Counter",
+        "desc": "Indian street food station with various chaat items",
+        "veg": true,
+        "priceRange": "₹150-250"
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "src": "assets/images/gallery/wedding_buffet_1.jpg",
+      "alt": "Wedding buffet spread",
+      "caption": "Traditional Wedding Buffet Setup",
+      "category": "wedding"
+    },
+    {
+      "src": "assets/images/gallery/birthday_table.jpg",
+      "alt": "Birthday party catering",
+      "caption": "Birthday Party Catering Setup",
+      "category": "birthday"
+    },
+    {
+      "src": "assets/images/gallery/corporate_lunch.jpg",
+      "alt": "Corporate lunch setup",
+      "caption": "Corporate Event Catering",
+      "category": "corporate"
+    },
+    {
+      "src": "assets/images/gallery/dosa_station.jpg",
+      "alt": "Live dosa making station",
+      "caption": "Live Dosa Counter at Reception",
+      "category": "reception"
+    },
+    {
+      "src": "assets/images/gallery/idli_sambar.jpg",
+      "alt": "Traditional idli and sambar",
+      "caption": "Fresh Idli with Sambar and Chutneys",
+      "category": "breakfast"
+    },
+    {
+      "src": "assets/images/gallery/biryani_spread.jpg",
+      "alt": "Biryani varieties",
+      "caption": "Chicken and Mutton Biryani Spread",
+      "category": "dinner"
+    },
+    {
+      "src": "assets/images/gallery/festival_thali.jpg",
+      "alt": "Festival special thali",
+      "caption": "Festival Special Vegetarian Thali",
+      "category": "festival"
+    },
+    {
+      "src": "assets/images/gallery/tea_snacks.jpg",
+      "alt": "Evening tea time snacks",
+      "caption": "Traditional Tea Time Snacks",
+      "category": "tea"
+    },
+    {
+      "src": "assets/images/gallery/wedding_sweets.jpg",
+      "alt": "Wedding sweets display",
+      "caption": "Wedding Sweets and Desserts",
+      "category": "wedding"
+    },
+    {
+      "src": "assets/images/gallery/sadhya_banana_leaf.jpg",
+      "alt": "Traditional sadhya on banana leaf",
+      "caption": "Traditional Sadhya on Banana Leaf",
+      "category": "wedding"
+    },
+    {
+      "src": "assets/images/gallery/housewarming_spread.jpg",
+      "alt": "Housewarming ceremony food",
+      "caption": "Housewarming Ceremony Spread",
+      "category": "housewarming"
+    },
+    {
+      "src": "assets/images/gallery/baby_shower_snacks.jpg",
+      "alt": "Baby shower catering",
+      "caption": "Baby Shower Celebration Catering",
+      "category": "babyshower"
+    }
+  ]
+}

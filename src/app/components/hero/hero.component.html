@@ -1,0 +1,58 @@
+<section class="hero" id="home" role="banner">
+  <div class="hero-background" aria-hidden="true"></div>
+  <div class="hero-overlay"></div>
+  
+  <div class="container hero-content">
+    <div class="hero-text">
+      <h2 class="hero-title">
+        Authentic South Indian Catering<br>
+        <span class="highlight">for Every Occasion</span>
+      </h2>
+      
+      <p class="hero-subtitle">
+        From intimate family gatherings to grand celebrations,
+        we bring the authentic taste of South India to your table.
+      </p>
+      
+      <div class="hero-cta">
+        <a href="#quote" 
+           class="btn btn-hero-primary" 
+           role="button" 
+           aria-describedby="cta-description">
+          Get Your Quote Today
+        </a>
+        
+        <a [href]="'tel:' + businessInfo?.phone" 
+           class="btn btn-hero-secondary" 
+           role="button" 
+           aria-label="Call Nans Catering now">
+          <span class="icon">📞</span>
+          Call Now
+        </a>
+      </div>
+      
+      <span id="cta-description" class="sr-only">
+        Request a personalized catering quote for your event
+      </span>
+    </div>
+    
+    <div class="hero-features" role="complementary">
+      <div class="feature-item">
+        <span class="feature-icon" aria-hidden="true">✓</span>
+        <span class="feature-text">Premium Quality</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon" aria-hidden="true">✓</span>
+        <span class="feature-text">Hygienic Preparation</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon" aria-hidden="true">✓</span>
+        <span class="feature-text">On-Time Delivery</span>
+      </div>
+      <div class="feature-item">
+        <span class="feature-icon" aria-hidden="true">✓</span>
+        <span class="feature-text">Customizable Menus</span>
+      </div>
+    </div>
+  </div>
+</section>

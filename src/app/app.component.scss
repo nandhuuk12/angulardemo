@@ -1,0 +1,33 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Smooth scroll behavior for the entire app */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus management for better accessibility */
+*:focus {
+  outline: 2px solid var(--primary-maroon);
+  outline-offset: 2px;
+}
+
+/* Skip link for screen reader users */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: var(--primary-maroon);
+  color: var(--neutral-white);
+  padding: 8px;
+  z-index: 1001;
+  border-radius: var(--border-radius-sm);
+  text-decoration: none;
+  
+  &:focus {
+    top: 6px;
+  }
+}

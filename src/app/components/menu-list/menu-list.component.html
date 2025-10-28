@@ -1,0 +1,263 @@
+<section class="menus" id="menus" role="main">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Our Menus</h2>
+      <div class="section-underline" aria-hidden="true"></div>
+      <p class="section-subtitle">
+        Authentic South Indian cuisine crafted with traditional recipes and fresh ingredients
+      </p>
+    </div>
+    
+    <div class="menu-sections" *ngIf="menus">
+      <!-- Breakfast Menu -->
+      <article class="menu-section" id="breakfast-menu" role="region" aria-labelledby="breakfast-title">
+        <div class="menu-header">
+          <h3 id="breakfast-title" class="menu-title">Breakfast</h3>
+          <p class="menu-description">Start your day with traditional South Indian breakfast</p>
+        </div>
+        
+        <div class="menu-items" role="list">
+          <div 
+            class="menu-item" 
+            role="listitem"
+            *ngFor="let item of menus.breakfast; trackBy: trackByItemName">
+            
+            <div class="item-content">
+              <div class="item-header">
+                <h4 class="item-name">{{ item.name }}</h4>
+                <span class="item-badge" 
+                      [class.veg]="item.veg" 
+                      [class.non-veg]="!item.veg"
+                      [attr.aria-label]="item.veg ? 'Vegetarian' : 'Non-vegetarian'">
+                  {{ item.veg ? '🟢' : '🔴' }}
+                </span>
+              </div>
+              
+              <p class="item-description">{{ item.desc }}</p>
+              
+              <div class="item-footer" *ngIf="item.priceRange">
+                <span class="item-price" aria-label="Price range">{{ item.priceRange }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <!-- Lunch Menu -->
+      <article class="menu-section" id="lunch-menu" role="region" aria-labelledby="lunch-title">
+        <div class="menu-header">
+          <h3 id="lunch-title" class="menu-title">Lunch</h3>
+          <p class="menu-description">Hearty South Indian meals for your midday appetite</p>
+        </div>
+        
+        <div class="menu-items" role="list">
+          <div 
+            class="menu-item" 
+            role="listitem"
+            *ngFor="let item of menus.lunch; trackBy: trackByItemName">
+            
+            <div class="item-content">
+              <div class="item-header">
+                <h4 class="item-name">{{ item.name }}</h4>
+                <span class="item-badge" 
+                      [class.veg]="item.veg" 
+                      [class.non-veg]="!item.veg"
+                      [attr.aria-label]="item.veg ? 'Vegetarian' : 'Non-vegetarian'">
+                  {{ item.veg ? '🟢' : '🔴' }}
+                </span>
+              </div>
+              
+              <p class="item-description">{{ item.desc }}</p>
+              
+              <div class="item-footer" *ngIf="item.priceRange">
+                <span class="item-price" aria-label="Price range">{{ item.priceRange }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <!-- Tea / Snacks Menu -->
+      <article class="menu-section" id="tea-menu" role="region" aria-labelledby="tea-title">
+        <div class="menu-header">
+          <h3 id="tea-title" class="menu-title">Tea & Snacks</h3>
+          <p class="menu-description">Perfect accompaniments for your evening tea</p>
+        </div>
+        
+        <div class="menu-items" role="list">
+          <div 
+            class="menu-item" 
+            role="listitem"
+            *ngFor="let item of menus.tea; trackBy: trackByItemName">
+            
+            <div class="item-content">
+              <div class="item-header">
+                <h4 class="item-name">{{ item.name }}</h4>
+                <span class="item-badge" 
+                      [class.veg]="item.veg" 
+                      [class.non-veg]="!item.veg"
+                      [attr.aria-label]="item.veg ? 'Vegetarian' : 'Non-vegetarian'">
+                  {{ item.veg ? '🟢' : '🔴' }}
+                </span>
+              </div>
+              
+              <p class="item-description">{{ item.desc }}</p>
+              
+              <div class="item-footer" *ngIf="item.priceRange">
+                <span class="item-price" aria-label="Price range">{{ item.priceRange }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <!-- Dinner Menu -->
+      <article class="menu-section" id="dinner-menu" role="region" aria-labelledby="dinner-title">
+        <div class="menu-header">
+          <h3 id="dinner-title" class="menu-title">Dinner</h3>
+          <p class="menu-description">Satisfying evening meals with authentic flavors</p>
+        </div>
+        
+        <div class="menu-items" role="list">
+          <div 
+            class="menu-item" 
+            role="listitem"
+            *ngFor="let item of menus.dinner; trackBy: trackByItemName">
+            
+            <div class="item-content">
+              <div class="item-header">
+                <h4 class="item-name">{{ item.name }}</h4>
+                <span class="item-badge" 
+                      [class.veg]="item.veg" 
+                      [class.non-veg]="!item.veg"
+                      [attr.aria-label]="item.veg ? 'Vegetarian' : 'Non-vegetarian'">
+                  {{ item.veg ? '🟢' : '🔴' }}
+                </span>
+              </div>
+              
+              <p class="item-description">{{ item.desc }}</p>
+              
+              <div class="item-footer" *ngIf="item.priceRange">
+                <span class="item-price" aria-label="Price range">{{ item.priceRange }}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <!-- Special Event Menus -->
+      <div class="special-menus">
+        <h3 class="special-title">Special Event Menus</h3>
+        
+        <!-- Birthday Special -->
+        <article class="menu-section special" id="birthday-special-menu" role="region" aria-labelledby="birthday-special-title">
+          <div class="menu-header">
+            <h4 id="birthday-special-title" class="menu-title">Birthday Special Menu</h4>
+            <p class="menu-description">Make birthdays extra special with our curated menu</p>
+          </div>
+          
+          <div class="menu-items" role="list">
+            <div 
+              class="menu-item" 
+              role="listitem"
+              *ngFor="let item of menus.birthday_special; trackBy: trackByItemName">
+              
+              <div class="item-content">
+                <div class="item-header">
+                  <h5 class="item-name">{{ item.name }}</h5>
+                  <span class="item-badge" 
+                        [class.veg]="item.veg" 
+                        [class.non-veg]="!item.veg"
+                        [attr.aria-label]="item.veg ? 'Vegetarian' : 'Non-vegetarian'">
+                    {{ item.veg ? '🟢' : '🔴' }}
+                  </span>
+                </div>
+                
+                <p class="item-description">{{ item.desc }}</p>
+                
+                <div class="item-footer" *ngIf="item.priceRange">
+                  <span class="item-price" aria-label="Price range">{{ item.priceRange }}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Marriage Menu -->
+        <article class="menu-section special" id="marriage-menu" role="region" aria-labelledby="marriage-title">
+          <div class="menu-header">
+            <h4 id="marriage-title" class="menu-title">Marriage Menu</h4>
+            <p class="menu-description">Traditional wedding feast for your special day</p>
+          </div>
+          
+          <div class="menu-items" role="list">
+            <div 
+              class="menu-item" 
+              role="listitem"
+              *ngFor="let item of menus.marriage_menu; trackBy: trackByItemName">
+              
+              <div class="item-content">
+                <div class="item-header">
+                  <h5 class="item-name">{{ item.name }}</h5>
+                  <span class="item-badge" 
+                        [class.veg]="item.veg" 
+                        [class.non-veg]="!item.veg"
+                        [attr.aria-label]="item.veg ? 'Vegetarian' : 'Non-vegetarian'">
+                    {{ item.veg ? '🟢' : '🔴' }}
+                  </span>
+                </div>
+                
+                <p class="item-description">{{ item.desc }}</p>
+                
+                <div class="item-footer" *ngIf="item.priceRange">
+                  <span class="item-price" aria-label="Price range">{{ item.priceRange }}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Reception Menu -->
+        <article class="menu-section special" id="reception-menu" role="region" aria-labelledby="reception-title">
+          <div class="menu-header">
+            <h4 id="reception-title" class="menu-title">Reception Menu</h4>
+            <p class="menu-description">Elegant buffet options for wedding receptions</p>
+          </div>
+          
+          <div class="menu-items" role="list">
+            <div 
+              class="menu-item" 
+              role="listitem"
+              *ngFor="let item of menus.reception_menu; trackBy: trackByItemName">
+              
+              <div class="item-content">
+                <div class="item-header">
+                  <h5 class="item-name">{{ item.name }}</h5>
+                  <span class="item-badge" 
+                        [class.veg]="item.veg" 
+                        [class.non-veg]="!item.veg"
+                        [attr.aria-label]="item.veg ? 'Vegetarian' : 'Non-vegetarian'">
+                    {{ item.veg ? '🟢' : '🔴' }}
+                  </span>
+                </div>
+                
+                <p class="item-description">{{ item.desc }}</p>
+                
+                <div class="item-footer" *ngIf="item.priceRange">
+                  <span class="item-price" aria-label="Price range">{{ item.priceRange }}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+    
+    <div class="menu-cta">
+      <p class="cta-text">Don't see what you're looking for? We offer custom menus!</p>
+      <a href="#quote" class="btn btn-primary" role="button">
+        Request Custom Menu
+      </a>
+    </div>
+  </div>
+</section>

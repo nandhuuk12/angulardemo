@@ -1,0 +1,16 @@
+/* Basic styles for footer */
+.footer {
+  padding: var(--spacing-3xl) 0;
+  background: var(--primary-maroon);
+  color: var(--neutral-white);
+}
+
+.footer .container {
+  max-width: 1200px;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: var(--spacing-2xl) 0;
+  }
+}

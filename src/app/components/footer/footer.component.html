@@ -1,0 +1,111 @@
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-content">
+      <!-- Business Information -->
+      <div class="footer-section business-info">
+        <div class="footer-logo">
+          <h3 class="logo-text">Nans Catering</h3>
+          <p class="tagline">Authentic South Indian Catering</p>
+        </div>
+        
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">📞</span>
+            <a [href]="'tel:' + businessInfo?.phone" 
+               class="contact-link" 
+               [attr.aria-label]="'Call ' + businessInfo?.name">
+              {{ businessInfo?.phone }}
+            </a>
+          </div>
+          
+          <div class="contact-item">
+            <span class="contact-icon" aria-hidden="true">✉️</span>
+            <a [href]="'mailto:' + businessInfo?.email" 
+               class="contact-link" 
+               [attr.aria-label]="'Email ' + businessInfo?.name">
+              {{ businessInfo?.email }}
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Quick Links -->
+      <div class="footer-section quick-links">
+        <h4 class="footer-title">Quick Links</h4>
+        <nav class="footer-nav" role="navigation" aria-label="Footer navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About Us</a></li>
+            <li><a href="#events" class="nav-link">Events We Cater</a></li>
+            <li><a href="#menus" class="nav-link">Our Menus</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#quote" class="nav-link">Get Quote</a></li>
+            <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          </ul>
+        </nav>
+      </div>
+      
+      <!-- Services -->
+      <div class="footer-section services">
+        <h4 class="footer-title">Our Services</h4>
+        <ul class="services-list">
+          <li class="service-item">Wedding Catering</li>
+          <li class="service-item">Corporate Events</li>
+          <li class="service-item">Birthday Parties</li>
+          <li class="service-item">Festival Celebrations</li>
+          <li class="service-item">Religious Ceremonies</li>
+          <li class="service-item">Custom Menu Planning</li>
+        </ul>
+      </div>
+      
+      <!-- Social & CTA -->
+      <div class="footer-section social-cta">
+        <h4 class="footer-title">Connect With Us</h4>
+        
+        <div class="social-links" role="list">
+          <a href="#" class="social-link" role="listitem" aria-label="Follow us on Facebook">
+            <span class="social-icon" aria-hidden="true">👾</span>
+            Facebook
+          </a>
+          <a href="#" class="social-link" role="listitem" aria-label="Follow us on Instagram">
+            <span class="social-icon" aria-hidden="true">📷</span>
+            Instagram
+          </a>
+          <a href="#" class="social-link" role="listitem" aria-label="Follow us on WhatsApp">
+            <span class="social-icon" aria-hidden="true">📱</span>
+            WhatsApp
+          </a>
+        </div>
+        
+        <div class="footer-cta">
+          <p class="cta-text">Ready to plan your event?</p>
+          <a href="#quote" class="btn btn-footer-primary" role="button">
+            Get Your Quote
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-content">
+        <p class="copyright">
+          © {{ currentYear }} {{ businessInfo?.name || 'Nans Catering' }}. All rights reserved.
+        </p>
+        
+        <div class="footer-features">
+          <span class="feature-badge">✓ Quality Assured</span>
+          <span class="feature-badge">✓ Hygienic Preparation</span>
+          <span class="feature-badge">✓ On-Time Delivery</span>
+          <span class="feature-badge">✓ Custom Menus</span>
+        </div>
+        
+        <div class="business-hours">
+          <p class="hours-title">Service Hours:</p>
+          <p class="hours-text">Mon-Sun: 6:00 AM - 11:00 PM</p>
+          <p class="hours-note">Advance booking required</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>

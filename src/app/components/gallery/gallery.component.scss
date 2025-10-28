@@ -1,0 +1,14 @@
+/* Basic styles for gallery */
+.gallery {
+  padding: var(--spacing-3xl) 0;
+}
+
+.gallery .container {
+  max-width: 1200px;
+}
+
+@media (max-width: 768px) {
+  .gallery {
+    padding: var(--spacing-2xl) 0;
+  }
+}

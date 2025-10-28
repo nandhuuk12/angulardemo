@@ -1,0 +1,117 @@
+<section class="testimonials" id="testimonials" role="main">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">What Our Clients Say</h2>
+      <div class="section-underline" aria-hidden="true"></div>
+      <p class="section-subtitle">
+        Hear from our satisfied customers about their experience with Nans Catering
+      </p>
+    </div>
+    
+    <div class="testimonials-container">
+      <div 
+        class="testimonials-carousel" 
+        role="region" 
+        aria-label="Customer testimonials carousel"
+        *ngIf="testimonials.length > 0">
+        
+        <div class="testimonial-track" 
+             [style.transform]="'translateX(-' + (currentIndex * 100) + '%)'">
+          
+          <article 
+            class="testimonial-slide" 
+            *ngFor="let testimonial of testimonials; let i = index; trackBy: trackByTestimonial"
+            [class.active]="i === currentIndex"
+            [attr.aria-hidden]="i !== currentIndex"
+            role="article">
+            
+            <div class="testimonial-content">
+              <div class="quote-icon" aria-hidden="true">“</div>
+              
+              <blockquote class="testimonial-text">
+                {{ testimonial.text }}
+              </blockquote>
+              
+              <div class="testimonial-rating" *ngIf="testimonial.rating" [attr.aria-label]="'Rating: ' + testimonial.rating + ' out of 5 stars'">
+                <span class="star" 
+                      *ngFor="let star of getStars(testimonial.rating)" 
+                      [class.filled]="star <= testimonial.rating"
+                      aria-hidden="true">
+                  ★
+                </span>
+                <span class="sr-only">{{ testimonial.rating }} out of 5 stars</span>
+              </div>
+              
+              <div class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">
+                  <span class="avatar-icon">👤</span>
+                </div>
+                
+                <div class="author-info">
+                  <cite class="author-name">{{ testimonial.name }}</cite>
+                  <p class="author-event" *ngIf="testimonial.event">
+                    {{ testimonial.event }} Event
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        
+        <!-- Navigation Controls -->
+        <div class="carousel-controls" *ngIf="testimonials.length > 1">
+          <button 
+            class="control-btn prev-btn" 
+            (click)="previousTestimonial()" 
+            [disabled]="currentIndex === 0"
+            aria-label="Previous testimonial">
+            ‹
+          </button>
+          
+          <div class="carousel-indicators" role="tablist" aria-label="Testimonial indicators">
+            <button 
+              class="indicator" 
+              *ngFor="let testimonial of testimonials; let i = index"
+              [class.active]="i === currentIndex"
+              (click)="goToTestimonial(i)"
+              [attr.aria-selected]="i === currentIndex"
+              [attr.aria-label]="'Go to testimonial ' + (i + 1)"
+              role="tab">
+            </button>
+          </div>
+          
+          <button 
+            class="control-btn next-btn" 
+            (click)="nextTestimonial()" 
+            [disabled]="currentIndex === testimonials.length - 1"
+            aria-label="Next testimonial">
+            ›
+          </button>
+        </div>
+      </div>
+      
+      <div class="testimonials-empty" *ngIf="testimonials.length === 0">
+        <p>Loading testimonials...</p>
+      </div>
+    </div>
+    
+    <!-- Call to Action -->
+    <div class="testimonials-cta">
+      <h3 class="cta-title">Ready to Create Your Own Success Story?</h3>
+      <p class="cta-text">Join our satisfied customers and experience exceptional catering service</p>
+      
+      <div class="cta-buttons">
+        <a href="#quote" class="btn btn-primary" role="button">
+          Get Your Quote
+        </a>
+        
+        <a [href]="'tel:' + businessInfo?.phone" 
+           class="btn btn-secondary" 
+           role="button" 
+           aria-label="Call Nans Catering now">
+          Call Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
