@@ -1,0 +1,189 @@
+<section class="regional-cuisine" id="regional-cuisine" role="main">
+  <div class="container">
+    <!-- Section Header -->
+    <div class="section-header">
+      <h2 class="section-title">Our Regional Cuisine Menus</h2>
+      <div class="section-underline" aria-hidden="true"></div>
+      <p class="section-subtitle">
+        Authentic flavors from every corner of India — curated for your special occasions.
+      </p>
+    </div>
+
+    <!-- Cuisine Tabs -->
+    <div class="cuisine-tabs" role="tablist">
+      <button 
+        *ngFor="let cuisine of regionalCuisines; trackBy: trackByCuisineId"
+        class="tab-button"
+        [class.active]="activeTab === cuisine.id"
+        [attr.aria-selected]="activeTab === cuisine.id"
+        [attr.aria-controls]="cuisine.id + '-panel'"
+        [attr.id]="cuisine.id + '-tab'"
+        role="tab"
+        (click)="setActiveTab(cuisine.id)">
+        {{ cuisine.name }}
+      </button>
+    </div>
+
+    <!-- Cuisine Content -->
+    <div class="cuisine-content">
+      <div 
+        *ngFor="let cuisine of regionalCuisines; trackBy: trackByCuisineId"
+        class="cuisine-panel"
+        [class.active]="activeTab === cuisine.id"
+        [attr.id]="cuisine.id + '-panel'"
+        [attr.aria-labelledby]="cuisine.id + '-tab'"
+        role="tabpanel">
+        
+        <div class="cuisine-header">
+          <h3 class="cuisine-title">{{ cuisine.name }}</h3>
+          <p class="cuisine-description">{{ cuisine.description }}</p>
+        </div>
+
+        <!-- Meal Type Sections -->
+        <div class="meal-sections">
+          <!-- Breakfast -->
+          <article class="meal-section" id="{{ cuisine.id }}-breakfast">
+            <div class="meal-header">
+              <h4 class="meal-title">
+                <span class="meal-icon" aria-hidden="true">🌅</span>
+                Breakfast
+              </h4>
+            </div>
+            <div class="meal-items">
+              <div class="meal-grid">
+                <div 
+                  *ngFor="let item of cuisine.meals.breakfast; trackBy: trackByItemName"
+                  class="meal-item"
+                  [class.signature]="item.signature">
+                  <div class="item-header">
+                    <h5 class="item-name">
+                      <span *ngIf="item.signature" class="signature-icon" aria-label="Signature dish">⭐</span>
+                      {{ item.name }}
+                    </h5>
+                  </div>
+                  <p *ngIf="item.desc" class="item-description">{{ item.desc }}</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Lunch -->
+          <article class="meal-section" id="{{ cuisine.id }}-lunch">
+            <div class="meal-header">
+              <h4 class="meal-title">
+                <span class="meal-icon" aria-hidden="true">🍛</span>
+                Lunch
+              </h4>
+            </div>
+            <div class="meal-items">
+              <div class="meal-grid">
+                <div 
+                  *ngFor="let item of cuisine.meals.lunch; trackBy: trackByItemName"
+                  class="meal-item"
+                  [class.signature]="item.signature">
+                  <div class="item-header">
+                    <h5 class="item-name">
+                      <span *ngIf="item.signature" class="signature-icon" aria-label="Signature dish">⭐</span>
+                      {{ item.name }}
+                    </h5>
+                  </div>
+                  <p *ngIf="item.desc" class="item-description">{{ item.desc }}</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Dinner -->
+          <article class="meal-section" id="{{ cuisine.id }}-dinner">
+            <div class="meal-header">
+              <h4 class="meal-title">
+                <span class="meal-icon" aria-hidden="true">🌇</span>
+                Dinner
+              </h4>
+            </div>
+            <div class="meal-items">
+              <div class="meal-grid">
+                <div 
+                  *ngFor="let item of cuisine.meals.dinner; trackBy: trackByItemName"
+                  class="meal-item"
+                  [class.signature]="item.signature">
+                  <div class="item-header">
+                    <h5 class="item-name">
+                      <span *ngIf="item.signature" class="signature-icon" aria-label="Signature dish">⭐</span>
+                      {{ item.name }}
+                    </h5>
+                  </div>
+                  <p *ngIf="item.desc" class="item-description">{{ item.desc }}</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Snacks -->
+          <article class="meal-section" id="{{ cuisine.id }}-snacks">
+            <div class="meal-header">
+              <h4 class="meal-title">
+                <span class="meal-icon" aria-hidden="true">🍘</span>
+                Snacks
+              </h4>
+            </div>
+            <div class="meal-items">
+              <div class="meal-grid">
+                <div 
+                  *ngFor="let item of cuisine.meals.snacks; trackBy: trackByItemName"
+                  class="meal-item"
+                  [class.signature]="item.signature">
+                  <div class="item-header">
+                    <h5 class="item-name">
+                      <span *ngIf="item.signature" class="signature-icon" aria-label="Signature dish">⭐</span>
+                      {{ item.name }}
+                    </h5>
+                  </div>
+                  <p *ngIf="item.desc" class="item-description">{{ item.desc }}</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Book This Menu Button -->
+        <div class="cuisine-cta">
+          <a href="#quote" class="btn btn-primary book-menu-btn" role="button">
+            Book This Menu
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bonus Section -->
+    <div class="fusion-suggestions">
+      <h3 class="fusion-title">🪔 Fusion & Mixed-Cuisine Event Suggestions</h3>
+      <div class="fusion-grid">
+        <div class="fusion-item">
+          <h4 class="event-type">Wedding</h4>
+          <p class="cuisine-combo">Tamil + Kerala + North Indian sweets</p>
+        </div>
+        <div class="fusion-item">
+          <h4 class="event-type">Reception</h4>
+          <p class="cuisine-combo">North Indian + Andhra spicy starters</p>
+        </div>
+        <div class="fusion-item">
+          <h4 class="event-type">Housewarming</h4>
+          <p class="cuisine-combo">Tamil Nadu traditional + Karnataka sweets</p>
+        </div>
+        <div class="fusion-item">
+          <h4 class="event-type">Onam / Vishu / Pongal</h4>
+          <p class="cuisine-combo">Pure Kerala or Tamil Nadu Sadya style</p>
+        </div>
+        <div class="fusion-item">
+          <h4 class="event-type">Corporate Event</h4>
+          <p class="cuisine-combo">South Indian breakfast + North Indian lunch</p>
+        </div>
+        <div class="fusion-item">
+          <h4 class="event-type">Festival Buffet</h4>
+          <p class="cuisine-combo">Andhra spicy rice + Kerala dessert + Tamil filter coffee</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

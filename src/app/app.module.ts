@@ -13,6 +13,7 @@ import { QuoteFormComponent } from './components/quote-form/quote-form.component
 import { TestimonialsComponent } from './components/testimonials/testimonials.component';
 import { FooterComponent } from './components/footer/footer.component';
 import { AboutComponent } from './components/about/about.component';
+import { RegionalMenuComponent } from './components/regional-menu/regional-menu.component';
 
 @NgModule({
   declarations: [
@@ -25,7 +26,8 @@ import { AboutComponent } from './components/about/about.component';
     QuoteFormComponent,
     TestimonialsComponent,
     FooterComponent,
-    AboutComponent
+    AboutComponent,
+    RegionalMenuComponent
   ],
   imports: [
     BrowserModule,
